@@ -1,0 +1,3 @@
+### Welcome to the piggybank wiki!
+
+Smart Piggy Bank is a piggy bank for home use but it has a more technological approach to the piggy banks. The piggy bank has a mechanism that is easy to use and safe for small children. The recognnization of the money thrown to the plate is detected via image processing and the transactions made are storing in a database. The Piggy Bank has also a website for viewing transaction details by users
